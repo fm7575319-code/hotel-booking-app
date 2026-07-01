@@ -1,0 +1,6 @@
+{
+  "name": "Luxury Hotel",
+  "description": "A high-end, elegant luxury hotel booking application styled in royal deep blue, gold, and white. Features rich listings, immersive details, room booking configurations, booking confirmation, history, and user profiles.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
